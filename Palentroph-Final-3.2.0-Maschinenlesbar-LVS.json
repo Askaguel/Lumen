@@ -1,0 +1,897 @@
+{
+  "schema": "palentroph.project-state.v1",
+  "project": "Palentroph",
+  "designation": "LVS",
+  "version": "3.2.0",
+  "copyright": "Palentroph · LVS — Copyright © Wolfgang Netik (10.12.2026)",
+  "date": "2026-12-10",
+  "release_status": "FINAL_PACKAGE_NOT_PRODUCTION_VALIDATED",
+  "baseline": "3.1.0 plus maintenance extension",
+  "tests": {
+    "release": "3.2.0",
+    "synthetic_tests": {
+      "testbericht.json": 10,
+      "test-security.json": 15,
+      "test-evidence.json": 8,
+      "test-context.json": 19,
+      "test-safety.json": 18,
+      "test-nexus.json": 10,
+      "test-cooperation.json": 16,
+      "test-additions.json": 22,
+      "test-alexa.json": 12,
+      "interface-research/test_visa.py": 3,
+      "test_ki_nexus.py": 16,
+      "test_maintenance.py": 8
+    },
+    "total_passed": 157,
+    "javascript_syntax": "passed",
+    "python_syntax": "passed",
+    "environment": {
+      "python": "3.13.5",
+      "node": "v22.16.0",
+      "os": "Linux"
+    },
+    "browser_ui": "Final not tested; old browser report historical only",
+    "real_devices": "not tested",
+    "live_models": "not tested",
+    "alexa": "offline only",
+    "external_connections": "not verified",
+    "emergency_calls": "not placed"
+  },
+  "implemented_local": [
+    "audio and FFT",
+    "file hashing",
+    "HTML diff",
+    "browser API inventory",
+    "voluntary incident notes",
+    "encryption backup",
+    "static Nexus cooperation",
+    "behavior guideline",
+    "synthetic measurement validation",
+    "offline Alexa simulation",
+    "NLM classification, model registry and opt-in catalog/review request construction",
+    "read-only integrity check and opt-in public model catalog discovery; mocked tests passed"
+  ],
+  "optional_untested": [
+    "PyVISA explicit identification query",
+    "two local model review runner"
+  ],
+  "specification_only": [
+    "legal and transaction review",
+    "native app integration",
+    "external AI handoffs",
+    "historical and future interfaces"
+  ],
+  "not_claimed": [
+    "crime or intent detection",
+    "patent novelty",
+    "universal compatibility",
+    "live external connection"
+  ],
+  "research_register": {
+    "schema": "palentroph.interface-research.v1",
+    "version": "0.2.0",
+    "scope": "authorized non-invasive civilian laboratory and device diagnostics",
+    "coverage": "representative, not exhaustive",
+    "interfaces": [
+      {
+        "id": "serial",
+        "era": "legacy-current",
+        "examples": [
+          "RS-232",
+          "RS-485",
+          "UART"
+        ],
+        "status": "RESEARCH",
+        "requires": "driver, explicit device and protocol"
+      },
+      {
+        "id": "gpib",
+        "era": "legacy-current",
+        "examples": [
+          "IEEE-488",
+          "GPIB"
+        ],
+        "status": "VISA_OPTIONAL",
+        "requires": "controller, VISA backend, compatible instrument"
+      },
+      {
+        "id": "usb",
+        "era": "current",
+        "examples": [
+          "USB-TMC",
+          "USB audio",
+          "HID"
+        ],
+        "status": "API_PRESENCE_ONLY",
+        "requires": "browser or driver, explicit permission"
+      },
+      {
+        "id": "ethernet",
+        "era": "current",
+        "examples": [
+          "Ethernet",
+          "TCP/IP",
+          "LXI"
+        ],
+        "status": "VISA_OPTIONAL",
+        "requires": "explicit authorized endpoint, compatible instrument"
+      },
+      {
+        "id": "wireless",
+        "era": "current",
+        "examples": [
+          "Bluetooth LE",
+          "Wi-Fi",
+          "NFC"
+        ],
+        "status": "API_PRESENCE_ONLY",
+        "requires": "compatible OS, adapter, permission"
+      },
+      {
+        "id": "lab-bus",
+        "era": "legacy-current",
+        "examples": [
+          "VXI",
+          "PXI",
+          "PXIe"
+        ],
+        "status": "RESEARCH",
+        "requires": "vendor drivers, supported chassis"
+      },
+      {
+        "id": "embedded",
+        "era": "current",
+        "examples": [
+          "I2C",
+          "SPI",
+          "CAN"
+        ],
+        "status": "RESEARCH",
+        "requires": "isolated lab hardware; no vehicle control"
+      },
+      {
+        "id": "industrial",
+        "era": "current",
+        "examples": [
+          "OPC UA",
+          "MQTT",
+          "Modbus"
+        ],
+        "status": "RESEARCH",
+        "requires": "authorized lab replica; no production control"
+      },
+      {
+        "id": "file",
+        "era": "legacy-current",
+        "examples": [
+          "JSON",
+          "CSV",
+          "vendor exports"
+        ],
+        "status": "JSON_IMPORT_IMPLEMENTED",
+        "requires": "authorized local JSON data in documented format"
+      },
+      {
+        "id": "future",
+        "era": "future-research",
+        "examples": [
+          "future optical links",
+          "next-generation instrument APIs",
+          "new sensor transports"
+        ],
+        "status": "HYPOTHESIS",
+        "requires": "published specification, driver, independent tests"
+      },
+      {
+        "id": "desktop",
+        "era": "current",
+        "examples": [
+          "Windows",
+          "macOS",
+          "Linux",
+          "BSD",
+          "ChromeOS"
+        ],
+        "status": "BROWSER_PROTOTYPE",
+        "requires": "native packaging and platform testing"
+      },
+      {
+        "id": "mobile",
+        "era": "current",
+        "examples": [
+          "Android",
+          "iOS",
+          "iPadOS",
+          "Fire OS"
+        ],
+        "status": "BROWSER_PROTOTYPE",
+        "requires": "HTTPS, permissions, native apps not implemented"
+      },
+      {
+        "id": "apple-apps",
+        "era": "current",
+        "examples": [
+          "App Intents",
+          "Shortcuts",
+          "Siri"
+        ],
+        "status": "RESEARCH",
+        "requires": "native app, user approval"
+      },
+      {
+        "id": "android-apps",
+        "era": "current",
+        "examples": [
+          "Android intents",
+          "App Links",
+          "Storage Access Framework"
+        ],
+        "status": "RESEARCH",
+        "requires": "native app, explicit grants"
+      },
+      {
+        "id": "windows-apps",
+        "era": "current",
+        "examples": [
+          "URI activation",
+          "WinRT",
+          "COM"
+        ],
+        "status": "RESEARCH",
+        "requires": "signed application and authorization"
+      },
+      {
+        "id": "linux-apps",
+        "era": "current",
+        "examples": [
+          "D-Bus",
+          "XDG portals",
+          "CLI"
+        ],
+        "status": "RESEARCH",
+        "requires": "desktop permissions and local IPC"
+      },
+      {
+        "id": "alexa",
+        "era": "current",
+        "examples": [
+          "Alexa Skills Kit",
+          "Alexa+"
+        ],
+        "status": "OFFLINE_SIMULATION",
+        "requires": "signed requests, account linking and deployment not implemented"
+      },
+      {
+        "id": "cloud-apps",
+        "era": "current",
+        "examples": [
+          "Amazon",
+          "Microsoft 365",
+          "Google Workspace",
+          "Apple services"
+        ],
+        "status": "RESEARCH",
+        "requires": "provider API, scoped OAuth and review"
+      },
+      {
+        "id": "retro",
+        "era": "legacy",
+        "examples": [
+          "Robotron",
+          "KC 85",
+          "Schneider/Amstrad CPC",
+          "Commodore",
+          "Atari",
+          "CP/M",
+          "DOS"
+        ],
+        "status": "RESEARCH",
+        "requires": "documented file formats, emulator or authorized serial adapter"
+      },
+      {
+        "id": "legacy-media",
+        "era": "legacy",
+        "examples": [
+          "disk images",
+          "tape images",
+          "parallel port",
+          "SCSI",
+          "IDE"
+        ],
+        "status": "RESEARCH",
+        "requires": "read-only export, format validation and isolation"
+      },
+      {
+        "id": "scientific-data",
+        "era": "current",
+        "examples": [
+          "HDF5",
+          "NetCDF",
+          "FITS",
+          "CSV",
+          "XML"
+        ],
+        "status": "RESEARCH",
+        "requires": "schema, parser, size limits and calibration metadata"
+      },
+      {
+        "id": "future-transport",
+        "era": "future-research",
+        "examples": [
+          "optical data links",
+          "future sensor buses",
+          "edge interoperability",
+          "new agent protocols"
+        ],
+        "status": "HYPOTHESIS",
+        "requires": "published specs, reversible tests and consent"
+      },
+      {
+        "id": "agent-handoff",
+        "era": "current",
+        "examples": [
+          "Lumen",
+          "Hydrogen",
+          "Codex",
+          "ChatGPT Work",
+          "local Nexus"
+        ],
+        "status": "LOCAL_STATIC_JSON_ONLY",
+        "requires": "authorized external endpoint and independent tests"
+      }
+    ],
+    "excluded": [
+      "weapons",
+      "targeting",
+      "military operational networks",
+      "covert collection",
+      "unauthorized devices",
+      "automatic endpoint scanning",
+      "control of critical infrastructure"
+    ],
+    "copyright": "Palentroph · LVS — Copyright © Wolfgang Netik (10.12.2026)"
+  },
+  "publication": {
+    "github": "not uploaded",
+    "license": "not selected",
+    "public_release": "not approved",
+    "email": "not sent"
+  },
+  "source_references": [
+    "https://www.epo.org/en/legal/epc/2020/a54.html",
+    "https://developer.apple.com/documentation/appintents",
+    "https://www.developer.amazon.com/docs/alexaplus/account-linking/alexa-to-your-app-step2",
+    "https://openrouter.ai/docs/api/api-reference/models/get-models",
+    "https://huggingface.co/docs/inference-providers/hub-api",
+    "https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/github-advisory-database",
+    "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review",
+    "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api",
+    "https://aistudio.yandex.ru/en/docs/ai-studio/operations/models/get",
+    "https://www.cert.at/"
+  ],
+  "rights": "project attribution; legal ownership and novelty not independently verified",
+  "display_name": "Palentroph (Final) 3.2.0 · LVS",
+  "ki_nexus": {
+    "registry": {
+      "schema": "palentroph.ki-nexus.registry.v1",
+      "copyright": "Palentroph · LVS — Copyright © Wolfgang Netik (10.12.2026)",
+      "date": "2026-12-10",
+      "coverage": "representative, extensible; not all models, no model weights included",
+      "sources": {
+        "openai": "https://platform.openai.com/docs/api-reference/models",
+        "anthropic": "https://docs.anthropic.com/en/api/models-list",
+        "gemini": "https://ai.google.dev/api/models",
+        "deepseek": "https://api-docs.deepseek.com/api/list-models/",
+        "gateway": "https://openrouter.ai/docs/api/api-reference/models/get-models",
+        "local": "https://docs.ollama.com/api/tags",
+        "qwen": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
+        "hf": "https://huggingface.co/docs/inference-providers/en/providers",
+        "bedrock": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
+        "china_directory": "https://china-llm.com/provider?category=LLM_API",
+        "provider_overview": "https://theaiengineering.com/platforms/model-providers",
+        "sber": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api",
+        "yandex": "https://aistudio.yandex.ru/en/docs/ai-studio/operations/models/get",
+        "hf_catalog": "https://huggingface.co/docs/inference-providers/hub-api"
+      },
+      "families": [
+        {
+          "provider": "OpenAI",
+          "families": "GPT, o-series, GPT-OSS",
+          "origin": "USA",
+          "route_candidate": "openai",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Anthropic",
+          "families": "Claude",
+          "origin": "USA",
+          "route_candidate": "anthropic",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Google DeepMind",
+          "families": "Gemini, Gemma",
+          "origin": "USA/UK",
+          "route_candidate": "gemini",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Meta",
+          "families": "Llama",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "xAI",
+          "families": "Grok",
+          "origin": "USA",
+          "route_candidate": "gateway",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Microsoft",
+          "families": "Phi, MAI",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Amazon",
+          "families": "Nova, Titan",
+          "origin": "USA",
+          "route_candidate": "bedrock research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "IBM",
+          "families": "Granite",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "NVIDIA",
+          "families": "Nemotron",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Allen AI",
+          "families": "OLMo, Tulu",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Databricks",
+          "families": "DBRX",
+          "origin": "USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "AI21 Labs",
+          "families": "Jamba",
+          "origin": "Israel",
+          "route_candidate": "gateway",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Cohere",
+          "families": "Command, Aya",
+          "origin": "Canada",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Mistral AI",
+          "families": "Mistral, Mixtral, Codestral",
+          "origin": "France",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Aleph Alpha",
+          "families": "Pharia",
+          "origin": "Germany",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "DeepSeek",
+          "families": "DeepSeek",
+          "origin": "China",
+          "route_candidate": "deepseek",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Alibaba",
+          "families": "Qwen",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Moonshot AI",
+          "families": "Kimi",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Zhipu AI / Z.ai",
+          "families": "GLM",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "MiniMax",
+          "families": "MiniMax",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Baidu",
+          "families": "ERNIE",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "ByteDance",
+          "families": "Doubao, Seed",
+          "origin": "China",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Tencent",
+          "families": "Hunyuan",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "StepFun",
+          "families": "Step",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Baichuan",
+          "families": "Baichuan",
+          "origin": "China",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "01.AI",
+          "families": "Yi",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "iFlytek",
+          "families": "Spark",
+          "origin": "China",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Xiaomi",
+          "families": "MiMo",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Meituan",
+          "families": "LongCat",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "SenseTime",
+          "families": "SenseNova",
+          "origin": "China",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "OpenBMB",
+          "families": "MiniCPM",
+          "origin": "China",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Upstage",
+          "families": "Solar",
+          "origin": "South Korea",
+          "route_candidate": "gateway",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Naver",
+          "families": "HyperCLOVA X",
+          "origin": "South Korea",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "LG AI Research",
+          "families": "EXAONE",
+          "origin": "South Korea",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Sakana AI",
+          "families": "AI research models",
+          "origin": "Japan",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Preferred Networks",
+          "families": "PLaMo",
+          "origin": "Japan",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "NTT",
+          "families": "tsuzumi",
+          "origin": "Japan",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "AI Singapore",
+          "families": "SEA-LION",
+          "origin": "Singapore",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Technology Innovation Institute",
+          "families": "Falcon",
+          "origin": "UAE",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "G42 / MBZUAI",
+          "families": "Jais",
+          "origin": "UAE",
+          "route_candidate": "research/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Sarvam AI",
+          "families": "Sarvam",
+          "origin": "India",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Krutrim",
+          "families": "Krutrim",
+          "origin": "India",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Yandex",
+          "families": "YandexGPT",
+          "origin": "Russia",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false,
+          "official_source": "https://aistudio.yandex.ru/en/docs/ai-studio/operations/models/get",
+          "external_access": "not authorized or tested; review applicable legal restrictions before use"
+        },
+        {
+          "provider": "Sber",
+          "families": "GigaChat",
+          "origin": "Russia",
+          "route_candidate": "research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false,
+          "official_source": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api",
+          "external_access": "not authorized or tested; review applicable legal restrictions before use"
+        },
+        {
+          "provider": "BSC",
+          "families": "ALIA / Salamandra",
+          "origin": "Spain",
+          "route_candidate": "research/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "ETH Zürich / EPFL",
+          "families": "Apertus",
+          "origin": "Switzerland",
+          "route_candidate": "research/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Hugging Face",
+          "families": "SmolLM, Idefics",
+          "origin": "France/USA",
+          "route_candidate": "gateway/local",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Perplexity",
+          "families": "Sonar",
+          "origin": "USA",
+          "route_candidate": "gateway",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Stability AI",
+          "families": "Stable Diffusion",
+          "origin": "UK",
+          "route_candidate": "non-text research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "Black Forest Labs",
+          "families": "FLUX",
+          "origin": "Germany",
+          "route_candidate": "non-text research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        },
+        {
+          "provider": "ElevenLabs",
+          "families": "Speech models",
+          "origin": "USA/UK",
+          "route_candidate": "non-text research",
+          "status": "CATALOG_ONLY",
+          "live_access_verified": false
+        }
+      ],
+      "other_gateways_research": [
+        "Azure AI Foundry",
+        "Google Vertex AI",
+        "Amazon Bedrock",
+        "Hugging Face Inference Providers",
+        "Groq",
+        "Together AI",
+        "Fireworks AI",
+        "Cerebras",
+        "NVIDIA NIM",
+        "ModelScope",
+        "SiliconFlow",
+        "vLLM",
+        "llama.cpp",
+        "LM Studio",
+        "LiteLLM"
+      ],
+      "future": [
+        "MCP tool interoperability (not a model inference protocol)",
+        "A2A agent interoperability",
+        "speech, vision, embedding, robotics models: separate contracts",
+        "model cards, license/region checks and availability snapshots",
+        "independent model lineage tracking and empirical counter-review"
+      ],
+      "release": "3.2.0",
+      "nlm": {
+        "meaning": "Neuronale Sprachmodelle / neural language models",
+        "scope": [
+          "autoregressive language models",
+          "encoder and encoder-decoder language models",
+          "small and large language models",
+          "multilingual and domain-specific language models",
+          "multimodal language models"
+        ],
+        "note": "NLM is a class, not a vendor or model ID; LLMs are a subset. Not every registered family is an NLM; audio/image-only and research entries are catalog-only.",
+        "discovery": "Explicit catalog query; no automatic network requests.",
+        "limitations": "Text review adapters only; embedding, encoder-only, audio and image inference not implemented."
+      }
+    },
+    "prepared_routes": [
+      "openai",
+      "anthropic",
+      "gemini",
+      "deepseek",
+      "openrouter",
+      "ollama"
+    ],
+    "actual_external_connections": 0,
+    "data_transfer": "only explicit synthetic QA; no private records",
+    "status": "offline tests passed; live access unverified"
+  },
+  "maintenance": {
+    "schema": "palentroph.maintenance.v1",
+    "version": "3.2.0",
+    "copyright": "Palentroph · LVS — Copyright © Wolfgang Netik (10.12.2026)",
+    "cadence": "daily",
+    "network_default": false,
+    "automatic_install": false,
+    "automatic_publish": false,
+    "official_sources": {
+      "model_catalog": "https://openrouter.ai/docs/api/api-reference/models/get-models",
+      "huggingface": "https://huggingface.co/docs/inference-providers/hub-api",
+      "security": "https://docs.github.com/en/code-security/concepts/vulnerability-reporting-and-management/github-advisory-database",
+      "dependency_review": "https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review",
+      "sber": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api",
+      "yandex": "https://aistudio.yandex.ru/en/docs/ai-studio/operations/models/get",
+      "cert_at": "https://www.cert.at/"
+    },
+    "checks": [
+      "read-only model catalog metadata",
+      "local regression tests",
+      "SHA-256 manifest",
+      "dependency and runtime advisory review",
+      "interface changes",
+      "licensing and privacy review"
+    ],
+    "review_gate": [
+      "record source and date",
+      "check compatibility and rights",
+      "synthetic regression test",
+      "explicit approval before installation or external connection",
+      "rollback and versioning"
+    ],
+    "coverage": "representative; no guarantee of completeness",
+    "external_automation": "existing Palentroph E-Mail-Briefing updated successfully; no GitHub repository connection"
+  }
+}
